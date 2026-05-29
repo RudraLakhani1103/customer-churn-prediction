@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (generated, can be recreated)
+data/telecom_customers.csv
+data/processed_data.csv
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
