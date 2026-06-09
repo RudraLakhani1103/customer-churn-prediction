@@ -32,5 +32,8 @@ dist/
 build/
 *.egg-info/
 
+# Generated plots
+plots/
+
 # Logs
 *.log
